@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T07:27:31.930Z",
+  "updated": "2026-11-28T19:52:29.816Z",
   "total_tracked": 173,
   "top": [
     {
@@ -9,10 +9,22 @@
       "yield": "28.7%"
     },
     {
+      "symbol": "AMYY",
+      "name": "GraniteShares YieldBOOST AMD ETF",
+      "votes": 1,
+      "yield": "71%"
+    },
+    {
       "symbol": "JEPQ",
       "name": "JPMorgan NASDAQ Equity Premium Income ETF",
       "votes": 1,
       "yield": "11.7%"
+    },
+    {
+      "symbol": "SPYI",
+      "name": "NEOS S&P 500 High Income ETF",
+      "votes": 1,
+      "yield": "11.40%"
     },
     {
       "symbol": "AAPW",
@@ -45,22 +57,10 @@
       "yield": "56%"
     },
     {
-      "symbol": "AMYY",
-      "name": "GraniteShares YieldBOOST AMD ETF",
-      "votes": 0,
-      "yield": "71%"
-    },
-    {
       "symbol": "AMZW",
       "name": "Roundhill AMZN WeeklyPay ETF",
       "votes": 0,
       "yield": "25%"
-    },
-    {
-      "symbol": "AMZY",
-      "name": "YieldMax AMZN Option Income Strategy ETF",
-      "votes": 0,
-      "yield": "51%"
     }
   ]
 }
