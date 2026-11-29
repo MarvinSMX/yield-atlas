@@ -1,66 +1,66 @@
 {
-  "updated": "2026-11-28T19:52:29.816Z",
+  "updated": "2026-11-29T06:59:03.556Z",
   "total_tracked": 173,
   "top": [
+    {
+      "symbol": "GPIX",
+      "name": "Goldman Sachs S&P 500 Premium Income ETF",
+      "votes": 9,
+      "yield": "8.5%"
+    },
+    {
+      "symbol": "TMGN",
+      "name": "TappAlpha Cboe Magnificent 10 Growth & Daily Income ETF",
+      "votes": 8,
+      "yield": "22%"
+    },
+    {
+      "symbol": "FIZY",
+      "name": "Fitz-Gerald Must Have Portfolio and Options Overlay ETF",
+      "votes": 7,
+      "yield": "14%"
+    },
+    {
+      "symbol": "DIVB",
+      "name": "iShares Core Dividend ETF",
+      "votes": 6,
+      "yield": "2.3%"
+    },
+    {
+      "symbol": "COWS",
+      "name": "Amplify Cash Flow Dividend Leaders ETF",
+      "votes": 4,
+      "yield": "1.4%"
+    },
+    {
+      "symbol": "HCOW",
+      "name": "Amplify COWS Covered Call ETF",
+      "votes": 4,
+      "yield": "10.0%"
+    },
+    {
+      "symbol": "HDV",
+      "name": "iShares Core High Dividend ETF",
+      "votes": 4,
+      "yield": "3.1%"
+    },
+    {
+      "symbol": "SEPI",
+      "name": "Shelton Equity Premium Income ETF",
+      "votes": 4,
+      "yield": "8.3%"
+    },
+    {
+      "symbol": "TYLG",
+      "name": "Information Technology Covered Call & Growth ETF",
+      "votes": 4,
+      "yield": "11.8%"
+    },
     {
       "symbol": "AMDW",
       "name": "AMDW AMD WeeklyPay ETF",
       "votes": 1,
       "yield": "28.7%"
-    },
-    {
-      "symbol": "AMYY",
-      "name": "GraniteShares YieldBOOST AMD ETF",
-      "votes": 1,
-      "yield": "71%"
-    },
-    {
-      "symbol": "JEPQ",
-      "name": "JPMorgan NASDAQ Equity Premium Income ETF",
-      "votes": 1,
-      "yield": "11.7%"
-    },
-    {
-      "symbol": "SPYI",
-      "name": "NEOS S&P 500 High Income ETF",
-      "votes": 1,
-      "yield": "11.40%"
-    },
-    {
-      "symbol": "AAPW",
-      "name": "Roundhill AAPL WeeklyPay ETF",
-      "votes": 0,
-      "yield": "19%"
-    },
-    {
-      "symbol": "ACKY",
-      "name": "VistaShares Target 15 ACKtivist Distribution ETF",
-      "votes": 0,
-      "yield": "15.0%"
-    },
-    {
-      "symbol": "AHD",
-      "name": "GraniteShares Autocallable HOOD ETF",
-      "votes": 0,
-      "yield": "39%"
-    },
-    {
-      "symbol": "AIPI",
-      "name": "REX AI Equity Premium Income ETF",
-      "votes": 0,
-      "yield": "34.8%"
-    },
-    {
-      "symbol": "AMDY",
-      "name": "YieldMax AMD Option Income Strategy ETF",
-      "votes": 0,
-      "yield": "56%"
-    },
-    {
-      "symbol": "AMZW",
-      "name": "Roundhill AMZN WeeklyPay ETF",
-      "votes": 0,
-      "yield": "25%"
     }
   ]
 }
