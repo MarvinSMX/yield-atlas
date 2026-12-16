@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-16T08:26:50.957Z",
+  "updated": "2026-12-16T20:57:44.317Z",
   "total_tracked": 179,
   "top": [
     {
       "symbol": "GPIX",
       "name": "Goldman Sachs S&P 500 Premium Income ETF",
       "votes": 11,
-      "yield": "9.0%"
+      "yield": "9.3%"
     },
     {
       "symbol": "AMDW",
       "name": "AMDW AMD WeeklyPay ETF",
-      "votes": 9,
-      "yield": "93.4%"
+      "votes": 10,
+      "yield": "96.4%"
     },
     {
       "symbol": "JEPQ",
@@ -33,6 +33,12 @@
       "yield": "40.4%"
     },
     {
+      "symbol": "SCHD",
+      "name": "Schwab U.S. Dividend Equity ETF",
+      "votes": 6,
+      "yield": "3.2%"
+    },
+    {
       "symbol": "SPYI",
       "name": "NEOS S&P 500 High Income ETF",
       "votes": 6,
@@ -42,25 +48,19 @@
       "symbol": "COWS",
       "name": "Amplify Cash Flow Dividend Leaders ETF",
       "votes": 5,
-      "yield": "1.3%"
+      "yield": "1.4%"
     },
     {
       "symbol": "DIVB",
       "name": "iShares Core Dividend ETF",
       "votes": 5,
-      "yield": "2.2%"
+      "yield": "2.4%"
     },
     {
       "symbol": "GPIQ",
       "name": "Goldman Sachs Nasdaq-100 Premium Income ETF",
       "votes": 5,
-      "yield": "11.4%"
-    },
-    {
-      "symbol": "HAKY",
-      "name": "Amplify HACK Cybersecurity Covered Call ETF",
-      "votes": 5,
-      "yield": "14%"
+      "yield": "11.6%"
     }
   ]
 }
