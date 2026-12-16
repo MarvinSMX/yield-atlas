@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15T13:48:56.820Z",
-  "total_tracked": 178,
+  "updated": "2026-12-16T08:26:50.957Z",
+  "total_tracked": 179,
   "top": [
     {
       "symbol": "GPIX",
@@ -9,16 +9,16 @@
       "yield": "9.0%"
     },
     {
+      "symbol": "AMDW",
+      "name": "AMDW AMD WeeklyPay ETF",
+      "votes": 9,
+      "yield": "93.4%"
+    },
+    {
       "symbol": "JEPQ",
       "name": "JPMorgan NASDAQ Equity Premium Income ETF",
       "votes": 9,
       "yield": "12.1%"
-    },
-    {
-      "symbol": "AMDW",
-      "name": "AMDW AMD WeeklyPay ETF",
-      "votes": 7,
-      "yield": "93.4%"
     },
     {
       "symbol": "TMGN",
@@ -30,7 +30,7 @@
       "symbol": "CHPY",
       "name": "YieldMax Semiconductor Portfolio Option Income ETF",
       "votes": 6,
-      "yield": "40.5%"
+      "yield": "40.4%"
     },
     {
       "symbol": "SPYI",
