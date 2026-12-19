@@ -1,66 +1,66 @@
 {
-  "updated": "2026-12-18T12:25:55.479Z",
+  "updated": "2026-12-19T04:50:33.536Z",
   "total_tracked": 179,
   "top": [
     {
-      "symbol": "AMDW",
-      "name": "AMDW AMD WeeklyPay ETF",
-      "votes": 13,
-      "yield": "86.7%"
+      "symbol": "CSHI",
+      "name": "NEOS Enhanced Income 1-3 Month T-Bill ETF",
+      "votes": 2,
+      "yield": "5.0%"
     },
     {
-      "symbol": "CHPY",
-      "name": "YieldMax Semiconductor Portfolio Option Income ETF",
-      "votes": 12,
-      "yield": "40.4%"
-    },
-    {
-      "symbol": "GPIX",
-      "name": "Goldman Sachs S&P 500 Premium Income ETF",
-      "votes": 11,
-      "yield": "9.0%"
-    },
-    {
-      "symbol": "TMGN",
-      "name": "TappAlpha Cboe Magnificent 10 Growth & Daily Income ETF",
-      "votes": 11,
-      "yield": "22%"
+      "symbol": "DIVB",
+      "name": "iShares Core Dividend ETF",
+      "votes": 2,
+      "yield": "2.4%"
     },
     {
       "symbol": "HAKY",
       "name": "Amplify HACK Cybersecurity Covered Call ETF",
-      "votes": 9,
+      "votes": 2,
       "yield": "14%"
     },
     {
-      "symbol": "JEPQ",
-      "name": "JPMorgan NASDAQ Equity Premium Income ETF",
-      "votes": 9,
-      "yield": "12.9%"
+      "symbol": "TMGN",
+      "name": "TappAlpha Cboe Magnificent 10 Growth & Daily Income ETF",
+      "votes": 2,
+      "yield": "22%"
     },
     {
-      "symbol": "QQQI",
-      "name": "NEOS Nasdaq 100 High Income ETF",
-      "votes": 7,
-      "yield": "14.2%"
+      "symbol": "AHD",
+      "name": "GraniteShares Autocallable HOOD ETF",
+      "votes": 1,
+      "yield": "36%"
     },
     {
-      "symbol": "CSHI",
-      "name": "NEOS Enhanced Income 1-3 Month T-Bill ETF",
-      "votes": 6,
-      "yield": "5.0%"
+      "symbol": "AMDW",
+      "name": "AMDW AMD WeeklyPay ETF",
+      "votes": 1,
+      "yield": "43.2%"
     },
     {
-      "symbol": "SCHD",
-      "name": "Schwab U.S. Dividend Equity ETF",
-      "votes": 6,
-      "yield": "3.2%"
+      "symbol": "CHPY",
+      "name": "YieldMax Semiconductor Portfolio Option Income ETF",
+      "votes": 1,
+      "yield": "40.4%"
     },
     {
-      "symbol": "SPYI",
-      "name": "NEOS S&P 500 High Income ETF",
-      "votes": 6,
-      "yield": "12.30%"
+      "symbol": "COIW",
+      "name": "Roundhill COIN WeeklyPay ETF",
+      "votes": 1,
+      "yield": "104.6%"
+    },
+    {
+      "symbol": "FIZY",
+      "name": "Fitz-Gerald Must Have Portfolio and Options Overlay ETF",
+      "votes": 1,
+      "yield": "14%"
+    },
+    {
+      "symbol": "HDV",
+      "name": "iShares Core High Dividend ETF",
+      "votes": 1,
+      "yield": "3.1%"
     }
   ]
 }
