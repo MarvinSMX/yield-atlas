@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T17:07:44.117Z",
+  "updated": "2026-12-20T21:24:09.121Z",
   "total_tracked": 179,
   "top": [
     {
@@ -39,16 +39,16 @@
       "yield": "5.0%"
     },
     {
+      "symbol": "COIW",
+      "name": "Roundhill COIN WeeklyPay ETF",
+      "votes": 3,
+      "yield": "104.6%"
+    },
+    {
       "symbol": "AMDW",
       "name": "AMDW AMD WeeklyPay ETF",
       "votes": 2,
       "yield": "43.2%"
-    },
-    {
-      "symbol": "COIW",
-      "name": "Roundhill COIN WeeklyPay ETF",
-      "votes": 2,
-      "yield": "104.6%"
     },
     {
       "symbol": "HDV",
