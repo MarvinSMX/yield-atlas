@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T21:24:09.121Z",
+  "updated": "2026-12-21T05:07:42.141Z",
   "total_tracked": 179,
   "top": [
     {
@@ -45,22 +45,22 @@
       "yield": "104.6%"
     },
     {
-      "symbol": "AMDW",
-      "name": "AMDW AMD WeeklyPay ETF",
-      "votes": 2,
-      "yield": "43.2%"
-    },
-    {
       "symbol": "HDV",
       "name": "iShares Core High Dividend ETF",
-      "votes": 2,
+      "votes": 3,
       "yield": "3.1%"
     },
     {
       "symbol": "JEPQ",
       "name": "JPMorgan NASDAQ Equity Premium Income ETF",
-      "votes": 2,
+      "votes": 3,
       "yield": "12.1%"
+    },
+    {
+      "symbol": "AMDW",
+      "name": "AMDW AMD WeeklyPay ETF",
+      "votes": 2,
+      "yield": "43.2%"
     }
   ]
 }
