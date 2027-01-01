@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01T06:23:51.160Z",
-  "total_tracked": 188,
+  "updated": "2027-01-01T19:42:24.565Z",
+  "total_tracked": 190,
   "top": [
     {
       "symbol": "HAKY",
@@ -18,18 +18,18 @@
       "symbol": "CHPY",
       "name": "YieldMax Semiconductor Portfolio Option Income ETF",
       "votes": 12,
-      "yield": "40.3%"
+      "yield": "40.2%"
     },
     {
       "symbol": "AMDW",
       "name": "AMDW AMD WeeklyPay ETF",
       "votes": 10,
-      "yield": "47.9%"
+      "yield": "48.8%"
     },
     {
       "symbol": "XLEI",
       "name": "State Street Energy Select Sector SPDR Premium Income ETF",
-      "votes": 8,
+      "votes": 9,
       "yield": "21.1%"
     },
     {
@@ -42,25 +42,25 @@
       "symbol": "OVL",
       "name": "Overlay Shares Large Cap Equity ETF",
       "votes": 7,
-      "yield": "10.5%"
+      "yield": "10.4%"
     },
     {
       "symbol": "JEPQ",
       "name": "JPMorgan NASDAQ Equity Premium Income ETF",
       "votes": 5,
-      "yield": "12.1%"
+      "yield": "12.4%"
+    },
+    {
+      "symbol": "PLTY",
+      "name": "YieldMax PLTR Option Income Strategy ETF",
+      "votes": 5,
+      "yield": "101%"
     },
     {
       "symbol": "QQQI",
       "name": "NEOS Nasdaq 100 High Income ETF",
       "votes": 5,
       "yield": "14.2%"
-    },
-    {
-      "symbol": "TMGN",
-      "name": "TappAlpha Cboe Magnificent 10 Growth & Daily Income ETF",
-      "votes": 5,
-      "yield": "21%"
     }
   ]
 }
