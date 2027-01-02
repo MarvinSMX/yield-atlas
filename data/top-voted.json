@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T05:47:19.530Z",
+  "updated": "2027-01-02T13:26:17.721Z",
   "total_tracked": 195,
   "top": [
     {
@@ -33,6 +33,12 @@
       "yield": "10.4%"
     },
     {
+      "symbol": "OVQ",
+      "name": "Overlay Shares Nasdaq 100 Income ETF",
+      "votes": 1,
+      "yield": "12%"
+    },
+    {
       "symbol": "SCHD",
       "name": "Schwab U.S. Dividend Equity ETF",
       "votes": 1,
@@ -55,12 +61,6 @@
       "name": "Roundhill AAPL WeeklyPay ETF",
       "votes": 0,
       "yield": "33%"
-    },
-    {
-      "symbol": "ACKY",
-      "name": "VistaShares Target 15 ACKtivist Distribution ETF",
-      "votes": 0,
-      "yield": "14.9%"
     }
   ]
 }
