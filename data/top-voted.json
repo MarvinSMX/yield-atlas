@@ -1,66 +1,66 @@
 {
-  "updated": "2027-01-01T19:42:24.565Z",
-  "total_tracked": 190,
+  "updated": "2027-01-02T05:47:19.530Z",
+  "total_tracked": 195,
   "top": [
-    {
-      "symbol": "HAKY",
-      "name": "Amplify HACK Cybersecurity Covered Call ETF",
-      "votes": 15,
-      "yield": "14%"
-    },
     {
       "symbol": "GPIX",
       "name": "Goldman Sachs S&P 500 Premium Income ETF",
-      "votes": 14,
+      "votes": 5,
       "yield": "8.5%"
-    },
-    {
-      "symbol": "CHPY",
-      "name": "YieldMax Semiconductor Portfolio Option Income ETF",
-      "votes": 12,
-      "yield": "40.2%"
     },
     {
       "symbol": "AMDW",
       "name": "AMDW AMD WeeklyPay ETF",
-      "votes": 10,
+      "votes": 3,
       "yield": "48.8%"
     },
     {
-      "symbol": "XLEI",
-      "name": "State Street Energy Select Sector SPDR Premium Income ETF",
-      "votes": 9,
-      "yield": "21.1%"
+      "symbol": "CHPY",
+      "name": "YieldMax Semiconductor Portfolio Option Income ETF",
+      "votes": 3,
+      "yield": "40.2%"
     },
     {
-      "symbol": "DIVB",
-      "name": "iShares Core Dividend ETF",
-      "votes": 7,
-      "yield": "2.4%"
+      "symbol": "OMAH",
+      "name": "VistaShares Target 15 Berkshire Select Income ETF",
+      "votes": 1,
+      "yield": "15.6%"
     },
     {
       "symbol": "OVL",
       "name": "Overlay Shares Large Cap Equity ETF",
-      "votes": 7,
+      "votes": 1,
       "yield": "10.4%"
     },
     {
-      "symbol": "JEPQ",
-      "name": "JPMorgan NASDAQ Equity Premium Income ETF",
-      "votes": 5,
-      "yield": "12.4%"
+      "symbol": "SCHD",
+      "name": "Schwab U.S. Dividend Equity ETF",
+      "votes": 1,
+      "yield": "3.1%"
     },
     {
-      "symbol": "PLTY",
-      "name": "YieldMax PLTR Option Income Strategy ETF",
-      "votes": 5,
-      "yield": "101%"
+      "symbol": "SPYT",
+      "name": "Defiance S&P 500 Income Target ETF",
+      "votes": 1,
+      "yield": "21.2%"
     },
     {
-      "symbol": "QQQI",
-      "name": "NEOS Nasdaq 100 High Income ETF",
-      "votes": 5,
-      "yield": "14.2%"
+      "symbol": "XLEI",
+      "name": "State Street Energy Select Sector SPDR Premium Income ETF",
+      "votes": 1,
+      "yield": "21.1%"
+    },
+    {
+      "symbol": "AAPW",
+      "name": "Roundhill AAPL WeeklyPay ETF",
+      "votes": 0,
+      "yield": "33%"
+    },
+    {
+      "symbol": "ACKY",
+      "name": "VistaShares Target 15 ACKtivist Distribution ETF",
+      "votes": 0,
+      "yield": "14.9%"
     }
   ]
 }
